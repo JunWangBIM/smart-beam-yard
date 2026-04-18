@@ -3,3 +3,4 @@ out
 node_modules
 *.local
 .env*
+.DS_Store
